@@ -1,0 +1,105 @@
+{
+    "users": [
+        {
+            "username": "sarmila",
+            "password": "123456789",
+            "role": "Attendee"
+        },
+        {
+            "username": "nithanya",
+            "password": "123456789",
+            "role": "Organizer"
+        },
+        {
+            "username": "sri",
+            "password": "123456789",
+            "role": "Reviewer"
+        },
+        {
+            "username": "jane",
+            "password": "123456789",
+            "role": "Author"
+        },
+        {
+            "username": "priya",
+            "email": "nithan@gmail.com",
+            "password": "987654321",
+            "role": "Reviewer"
+        },
+        {
+            "username": "panda",
+            "email": "tharshini@gmail.com",
+            "password": "pamda",
+            "role": "Reviewer"
+        },
+        {
+            "username": "tharshini",
+            "email": "sarmitharsh@gmail.com",
+            "password": "1234",
+            "role": "Reviewer"
+        },
+        {
+            "username": "hiritheesh",
+            "email": "helo@gmail.com",
+            "password": "123456789",
+            "role": "Attendee"
+        },
+        {
+            "username": "keerthi",
+            "email": "keerthi@gmail.com",
+            "password": "123456789",
+            "role": "Author"
+        }
+    ],
+    "papers": [
+        {
+            "id": "123",
+            "title": "CMS",
+            "author_username": "sarmila",
+            "status": "Accepted",
+            "reviewer_username": "sri"
+        },
+        {
+            "id": "ER4567",
+            "title": "AI Agent",
+            "author_username": "jane",
+            "status": "Rejected",
+            "reviewer_username": "sri"
+        },
+        {
+            "id": "dg453",
+            "title": "Social media",
+            "author_username": "hiritheesh",
+            "status": "Accepted",
+            "reviewer_username": "priya"
+        }
+    ],
+    "reviews": [
+        {
+            "paper_id": "123",
+            "score": 8,
+            "comments": "good",
+            "reviewer_username": "sri"
+        },
+        {
+            "paper_id": "ER4567",
+            "score": 6,
+            "comments": "Average",
+            "reviewer_username": "sri"
+        },
+        {
+            "paper_id": "dg453",
+            "score": 9,
+            "comments": "good",
+            "reviewer_username": "priya"
+        }
+    ],
+    "schedule": {
+        "date": "2026-05-30",
+        "topic": "CMS"
+    },
+    "attendees": [
+        "sarmila",
+        "hiritheesh"
+    ]
+}

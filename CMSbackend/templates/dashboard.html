@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - CMS</title>
+<link rel="stylesheet" href="/static/style.css">
+<script>
+  const USER_ROLE = "{{ role }}";
+  const USERNAME = "{{ username }}";
+</script>
+</head>
+<body>
+<nav class="navbar">
+  <div><strong>Conference Management System</strong></div>
+  <div>
+    <span>Welcome, {{ username }} ({{ role }})</span>
+    <a href="/logout" class="btn btn-small">Logout</a>
+  </div>
+</nav>
+
+<div class="container" id="dashboardContainer">
+  <!-- Dynamic Content Injected Here -->
+</div>
+
+<!-- Modal for notification -->
+<div id="notificationModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <p id="modalMessage"></p>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
